@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these prompts, please cite this repository. Citations for the associated papers will be added on publication."
+title: "LLM prompts for vascular radiology report extraction"
+type: software
+version: "1.0.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/pcarne/llm-vascular-report-extraction"
+authors:
+  - family-names: "Carne"
+    given-names: "Paul"
+    affiliation: "University of Michigan"

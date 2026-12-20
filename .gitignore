@@ -1,0 +1,26 @@
+# Never commit patient data or model output
+*.csv
+*.xlsx
+*.xls
+*.jsonl
+*.parquet
+*.pkl
+data/
+results/
+output/
+
+# Model weights
+models/
+*.safetensors
+*.bin
+
+# Python / editor
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+.claude/
+.DS_Store
